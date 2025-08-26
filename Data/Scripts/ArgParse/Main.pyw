@@ -69,6 +69,20 @@ Optional.add_argument(
 	help = "Logging level (0 = Info, 1 = Warning, 2 = Debug)"
 )
 
+Optional.add_argument(
+	"-e", "--engine",
+	type = str,
+	choices = ["matchering", "musical"], default = "matchering",
+	help = "Mastering engine: 'matchering' (default) or 'musical' (pedalboard-based)"
+)
+
+Optional.add_argument(
+	"-s", "--style",
+	type = str,
+	choices = ["standard", "dynamic", "smooth", "bright", "warm", "punchy"], default = "standard",
+	help = "Musical mastering style (only used with --engine musical)"
+)
+
 #-=-=-=-#
 
 Optional.add_argument(
